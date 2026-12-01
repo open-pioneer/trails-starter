@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-01
+
+- remove documentation files
+    - technical documentation moved to https://open-pioneer.dev/trails-docs/
+    - "internals" documents moved to https://github.com/open-pioneer/trails-core-packages/tree/main/docs/internals
+        - "Research" documents have been removed completely
+
 ## 2026-11-19
 
 [Show all changes](https://github.com/open-pioneer/trails-starter/compare/2026-10-30...2026-11-19)
