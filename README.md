@@ -22,7 +22,7 @@ $ pnpm run dev                                                 # Launch developm
 Vite will print the project's local address (usually <http://localhost:5173/>).
 Point your browser at it and start programming!
 
-Additional in-depth information can be found in the [Documentation](./docs/README.md).
+Additional in-depth information can be found in the [Documentation](https://open-pioneer.dev/trails-docs/).
 
 ## See also
 
